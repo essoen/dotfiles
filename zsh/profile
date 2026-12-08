@@ -125,3 +125,14 @@ DOTFILES_DIR="$(dirname "$(readlink -f ~/.zshrc)")"
 if [ -f "$DOTFILES_DIR/aliases" ]; then
     . "$DOTFILES_DIR/aliases"
 fi
+
+# bun completions
+[ -s "/Users/esso/.bun/_bun" ] && source "/Users/esso/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+
+# filen-cli
+PATH=$PATH:~/.filen-cli/bin
